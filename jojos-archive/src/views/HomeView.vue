@@ -1,19 +1,6 @@
 <template>
   <div class="home-page">
 
-    <!-- CABEÇALHO -->
-    <header class="header">
-      <h1>JOJO'S ARCHIVE</h1>
-
-      <nav>
-        <router-link to="/">HOME</router-link>
-        <router-link to="/partes">PARTES</router-link>
-        <router-link to="/personagens">PERSONAGENS</router-link>
-        <router-link to="/stands">STANDS</router-link>
-        <router-link to="/favoritos">FAVORITOS</router-link>
-      </nav>
-    </header>
-
     <!-- BANNER DE APRESENTAÇÃO -->
     <section class="hero">
       <div class="hero-content">

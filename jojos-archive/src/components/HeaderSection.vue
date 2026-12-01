@@ -1,16 +1,39 @@
 <template>
-    <hearder>
-        <h1>Jojo´s Archive</h1>
-        <p>Explore o universo de Jojo´s Bizarre Adventure</p>
-        <nav>
-            <ol>
-                <li><router-link to="/">Início</router-link></li>
-                <li><router-link to="/partes">Partes</router-link></li>
-                <li><router-link to="/personagens">Personagens</router-link></li>
-                <li><router-link to="/stands">Stands</router-link></li>
-                <li><router-link to="/favoritos">Favoritos</router-link></li>
-            </ol>
-        </nav>
-    </hearder>
+  <header class="header">
+
+    <router-link to="/" class="logo">
+      JOJO'S ARCHIVE
+    </router-link>
+
+    <nav class="navigation">
+
+      <router-link to="/" class="home-button">
+        HOME
+      </router-link>
+
+      <router-link to="/partes">
+        PARTES
+      </router-link>
+
+      <router-link to="/personagens">
+        PERSONAGENS
+      </router-link>
+
+      <router-link to="/stands">
+        STANDS
+      </router-link>
+
+      <router-link to="/favoritos">
+        FAVORITOS
+      </router-link>
+
+    </nav>
+
+  </header>
 </template>
 
+<script>
+export default {
+  name: 'HeaderSection'
+}
+</script>

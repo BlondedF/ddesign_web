@@ -313,3 +313,83 @@ a {
   }
 
 }
+
+/* CABEÇALHO GLOBAL */
+
+.header {
+  width: 100%;
+  min-height: 90px;
+  padding: 20px 5%;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+  background-color: #29243B;
+}
+
+.logo {
+  color: #F6C945;
+  font-size: 35px;
+  font-weight: bold;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.navigation a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navigation a:hover {
+  color: #F6C945;
+}
+
+/* BOTÃO HOME */
+
+.navigation .home-button {
+  background-color: #6945B8;
+  color: #FFFFFF;
+  padding: 10px 18px;
+  border-radius: 20px;
+}
+
+.navigation .home-button:hover {
+  background-color: #E94B85;
+  color: #FFFFFF;
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+  .header {
+    flex-direction: column;
+    padding: 20px 12px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+
+  .navigation {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .navigation a {
+    font-size: 11px;
+  }
+
+}
