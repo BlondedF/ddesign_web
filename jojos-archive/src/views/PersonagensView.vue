@@ -1,5 +1,5 @@
 <script>
-import { usePersonagensStore, usePersonagensStore } from '@/stores/usePersonagensStore'
+import { usePersonagensStore } from '@/stores/usePersonagensStore'
 import { useFavoritosStore } from '@/stores/useFavoritosStore'
 import CharactherCard from '@/components/CharactherCard.vue'
 
