@@ -3,6 +3,7 @@
         <h2>Partes de JoJo´s</h2>
 
         <ul>
+            <li>Parte 1 - Phantom Blood </li>
             <li>Parte 2 - Battle Tendency</li>
             <li>Parte 4 - Diamond is Unbreakable</li>
             <li>Parte 5 - Golden Wind</li>

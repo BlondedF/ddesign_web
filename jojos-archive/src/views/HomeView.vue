@@ -36,28 +36,28 @@
 
         <div class="character">
           <img
-            src="/images/joseph.jpg"
+            src="/imagens/joseph.jpg"
             alt="Joseph Joestar"
           />
-          <h3>Joseph</h3>
+          <h3>Joseph Joestar</h3>
           <p>Battle Tendency</p>
         </div>
 
         <div class="character">
           <img
-            src="/images/giorno.jpg"
+            src="/imagens/giorno.jpg"
             alt="Giorno Giovanna"
           />
-          <h3>Giorno</h3>
+          <h3>Giorno Giovanna</h3>
           <p>Golden Wind</p>
         </div>
 
         <div class="character">
           <img
-            src="/images/josuke.jpg"
+            src="/imagens/josuke.jpg"
             alt="Josuke Higashikata"
           />
-          <h3>Josuke</h3>
+          <h3>Josuke Higashikata</h3>
           <p>Diamond is Unbreakable</p>
         </div>
 
@@ -71,6 +71,12 @@
         DESCUBRA OS FAVORITOS!
       </router-link>
     </section>
+
+     <!-- RODAPÉ -->
+    <footer class="footer">
+      <p>JOJO'S ARCHIVE © 2026</p>
+      <p>Projeto desenvolvido para fins acadêmicos. Te amamos Hirohiko Araki</p>
+    </footer>
 
   </div>
 </template>
