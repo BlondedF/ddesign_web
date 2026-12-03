@@ -7,6 +7,7 @@
             <li>Parte 2 - Battle Tendency</li>
             <li>Parte 4 - Diamond is Unbreakable</li>
             <li>Parte 5 - Golden Wind</li>
+            <li>Parte 6 - Stone Ocean</li>
             <li>Parte 7 - Steel Ball Run</li>
         </ul>
     </article>

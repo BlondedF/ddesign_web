@@ -3,7 +3,7 @@ export const personagensLista = [
         id: 1,
         nome: 'Joseph Joestar',
         parte: 'Battle Tendency',
-        imagem: '/images/personagens/joseph.jpg'
+        imagem: '/imagens/personagens/joseph.jpg'
     },
     {
         id: 2,

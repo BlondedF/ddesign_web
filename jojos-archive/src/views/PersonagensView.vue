@@ -77,19 +77,10 @@
 
     </div>
 
-    <!-- MENSAGEM SEM RESULTADOS -->
-    <div
-      v-if="personagensFiltrados.length === 0"
-      class="empty-message"
-    >
-      <h3>Nenhum personagem encontrado!</h3>
-      <p>Tente pesquisar outro nome ou selecionar outra parte.</p>
-    </div>
-
     <!-- RODAPÉ -->
     <footer class="characters-footer">
       <p>JOJO'S ARCHIVE © 2026</p>
-      <p>Todo universo JoJo em um só lugar.</p>
+      <p>Projeto desenvolvido para fins acadêmicos. Te amamos Hirohiko Araki.</p>
     </footer>
 
   </section>
@@ -120,6 +111,7 @@ export default {
         'PARTE 2',
         'PARTE 4',
         'PARTE 5',
+        'PARTE 6',
         'PARTE 7'
       ],
 
@@ -129,77 +121,119 @@ export default {
           nome: 'Jonathan Joestar',
           parte: 'PARTE 1',
           habilidade: 'Hamon',
-          imagem: '/images/jonathan.jpg'
+          imagem: '/imagens/jonathan.jpg'
         },
         {
           id: 2,
           nome: 'Joseph Joestar',
           parte: 'PARTE 2',
           habilidade: 'Hamon',
-          imagem: '/images/joseph.jpg'
+          imagem: '/imagens/joseph.jpg'
         },
         {
           id: 3,
           nome: 'Caesar Zeppeli',
           parte: 'PARTE 2',
           habilidade: 'Hamon',
-          imagem: '/images/caesar.jpg'
+          imagem: '/imagens/caesar.jpg'
+        },
+        {
+          id: 5,
+          nome: ' Robert Speedwagon',
+          parte: 'PARTE 1',
+          habilidade: 'malandragem e lealdade',
+          imagem: '/imagens/speedwagon.jpg'
         },
         {
           id: 4,
           nome: 'Josuke Higashikata',
           parte: 'PARTE 4',
           habilidade: 'Crazy Diamond',
-          imagem: '/images/josuke.jpg'
-        },
-        {
-          id: 5,
-          nome: 'Okuyasu Nijimura',
-          parte: 'PARTE 4',
-          habilidade: 'The Hand',
-          imagem: '/images/okuyasu.jpg'
+          imagem: '/imagens/josuke.jpg'
         },
         {
           id: 6,
-          nome: 'Rohan Kishibe',
+          nome: 'Okuyasu Nijimura',
           parte: 'PARTE 4',
-          habilidade: 'Heaven\'s Door',
-          imagem: '/images/rohan.jpg'
+          habilidade: 'The Hand',
+          imagem: '/imagens/okuyasu.jpg'
         },
         {
           id: 7,
-          nome: 'Giorno Giovanna',
-          parte: 'PARTE 5',
-          habilidade: 'Gold Experience',
-          imagem: '/images/giorno.jpg'
+          nome: 'Rohan Kishibe',
+          parte: 'PARTE 4',
+          habilidade: 'Heaven\'s Door',
+          imagem: '/imagens/rohan_kishibe_chatonildo.jpg'
         },
         {
           id: 8,
-          nome: 'Bruno Bucciarati',
+          nome: 'Giorno Giovanna',
           parte: 'PARTE 5',
-          habilidade: 'Sticky Fingers',
-          imagem: '/images/bruno.jpg'
+          habilidade: 'Gold Experience',
+          imagem: '/imagens/giorno.jpg'
         },
         {
           id: 9,
-          nome: 'Guido Mista',
+          nome: 'Bruno Bucciarati',
           parte: 'PARTE 5',
-          habilidade: 'Sex Pistols',
-          imagem: '/images/mista.jpg'
+          habilidade: 'Sticky Fingers',
+          imagem: '/imagens/bruno.jpg'
         },
         {
           id: 10,
-          nome: 'Johnny Joestar',
-          parte: 'PARTE 7',
-          habilidade: 'Tusk',
-          imagem: '/images/johnny.jpg'
+          nome: 'Guido Mista',
+          parte: 'PARTE 5',
+          habilidade: 'Sex Pistols',
+          imagem: '/imagens/mista.jpg'
         },
         {
           id: 11,
+          nome: 'Johnny Joestar',
+          parte: 'PARTE 7',
+          habilidade: 'Tusk',
+          imagem: '/imagens/johnny.jpg'
+        },
+        {
+          id: 12,
           nome: 'Gyro Zeppeli',
           parte: 'PARTE 7',
-          habilidade: 'Spin',
-          imagem: '/images/gyro.jpg'
+          habilidade: 'Steel Ball',
+          imagem: '/imagens/gyro.jpg'
+        },
+        {
+          id: 13,
+          nome: 'Dio Brando',
+          parte: 'PARTE 1',
+          habilidade: 'Vampiro com o poder da máscara de pedra',
+          imagem: '/imagens/dio_demonio.jpg'
+        },
+        {
+          id: 14,
+          nome: 'Diego Brando',
+          parte: 'PARTE 7',
+          habilidade: 'Scary Monsters',
+          imagem: '/imagens/diego.jpg'
+        },
+        {
+          id: 15,
+          nome: 'Jolyne Cujoh',
+          parte: 'PARTE 6',
+          habilidade: 'Stone Free',
+          imagem: '/imagens/jolyne.jpg'
+        },
+        {
+          id: 16,
+          nome: 'Ermes Costello',
+          parte: 'PARTE 6',
+          habilidade: 'Kiss',
+          imagem: '/imagens/ermes.jpg'
+        },
+        {
+          id: 17,
+          nome: 'F.F',
+          parte: 'PARTE 6',
+          habilidade: 'FF é seu próprio Stand e Stand User.',
+          imagem: '/imagens/f.f.jpg'
         }
       ]
     }
