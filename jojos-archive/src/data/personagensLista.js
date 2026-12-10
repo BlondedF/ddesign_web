@@ -31,7 +31,7 @@ export const personagensLista = [
         id: 5,
         nome: 'Robert Speedwagon',
         parte: 'PARTE 1',
-        habilidade: 'malandragem e lealdade',
+        habilidade: 'Malandragem e Lealdade',
         imagem: '/imagens/speedwagon.jpg'
     },
     {
