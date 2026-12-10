@@ -86,7 +86,7 @@
 .results-heading {
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content:space-between;
   gap: 10px;
 
   margin-bottom: 20px;
@@ -139,7 +139,7 @@
 .character-image img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: fill;
   object-position: top center;
   display: block;
 }
