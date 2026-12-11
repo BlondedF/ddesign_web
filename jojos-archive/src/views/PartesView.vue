@@ -2,14 +2,8 @@
   <main class="partes-container">
 
     <section class="titulo-pagina">
-      <span>THE JOESTAR ADVENTURE</span>
 
-      <h1>EXPLORE AS PARTES</h1>
-
-      <p>
-        Seis aventuras extraordinárias.
-        Descubra esse universo!
-      </p>
+      <h1>EXPLORE AS PARTES DE JOJO'S</h1>
     </section>
 
     <section class="partes-lista">
@@ -58,6 +52,11 @@
     </section>
 
   </main>
+  <!-- RODAPÉ -->
+    <footer class="characters-footer">
+      <p>JOJO'S ARCHIVE © 2026</p>
+      <p>Projeto desenvolvido para fins acadêmicos. Te amamos Hirohiko Araki.</p>
+    </footer>
 </template>
 
 <script>
@@ -78,7 +77,7 @@ export default {
           descricao:
         'A história começa com Jonathan Joestar enfrentando seu irmão adotivo, Dio Brando, em uma batalha épica que define o destino da família Joestar.',
           tecnica: 'HAMON',
-          imagem: '/images/partes/phantom-blood.jpg',
+          imagem: '/imagens/partes/phantom_blood.jpg',
           classe: 'parte1'
         },
         {
@@ -90,7 +89,7 @@ export default {
           descricao:
             'Joseph enfrenta os misteriosos Homens do Pilar em uma aventura cheia de ação, estratégia e descobertas.',
           tecnica: 'HAMON',
-          imagem: '/images/partes/battle-tendency.jpg',
+          imagem: '/imagens/partes/battle tendency.jpg',
           classe: 'parte2'
         },
 
@@ -103,7 +102,7 @@ export default {
           descricao:
             'Na cidade de Morioh, Josuke e seus amigos enfrentam acontecimentos estranhos e usuários de Stand.',
           tecnica: 'STANDS',
-          imagem: '/images/partes/diamond-is-unbreakable.jpg',
+          imagem: '/imagens/partes/diamondis.jpg',
           classe: 'parte4'
         },
 
@@ -116,12 +115,24 @@ export default {
           descricao:
             'Giorno entra para a organização Passione e busca transformar o mundo do crime na Itália.',
           tecnica: 'STANDS',
-          imagem: '/images/partes/golden-wind.jpg',
+          imagem: '/imagens/partes/golduen.jpg',
           classe: 'parte5'
+        },
+        {
+          id: 5,
+          numero: '06',
+          nome: 'STONE OCEAN',
+          titulo: 'O Oceano de Pedra',
+          protagonista: 'Jolyne Cujoh',
+          descricao:
+            'Jolyne enfrenta desafios após ser presa e lutar por sua liberdade, enfrentando um padre.',
+          tecnica: 'STANDS',
+          imagem: '/imagens/partes/stone_ocean.jpg',
+          classe: 'parte6'
         },
 
         {
-          id: 5,
+          id: 6,
           numero: '07',
           nome: 'STEEL BALL RUN',
           titulo: 'A Grande Corrida',
@@ -129,11 +140,12 @@ export default {
           descricao:
             'Uma corrida atravessa os Estados Unidos e reúne competidores em uma jornada cheia de mistérios.',
           tecnica: 'SPIN & STANDS',
-          imagem: '/images/partes/steel-ball-run.jpg',
+          imagem: '/imagens/partes/balls.jpg',
           classe: 'parte7'
         }
       ]
     }
   }
 }
+
 </script>
