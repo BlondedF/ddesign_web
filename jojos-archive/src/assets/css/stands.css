@@ -1,0 +1,255 @@
+/* PÁGINA DE STANDS */
+
+.stands-page {
+    width: 100%;
+    color: #FFFFFF;
+    padding: 15px 0;
+}
+
+/* TÍTULO */
+.stands-page .page-heading {
+    text-align: center;
+    margin: 19px 0 35px;
+}
+
+.stands-page .page-heading h1 {
+    color: #F6C945;
+    font-size: 42px;
+    margin-bottom: 12px;
+}
+.stands-page .description {
+    color: #D8D1E5;
+    font-size: 16px;
+    line-height: 1.5;
+}
+/* PESQUISA */
+.stands-search {
+    margin-bottom: 30px;
+}
+.stands-search input {
+    width: 100%;
+    padding: 14px 18px;
+    border: 2px solid #6945BB;
+    border-radius: 12px;
+    outline: none;
+    background-color: #FFFFFF;
+    color: #29243B;
+    font-size: 15px;
+}
+
+.stands-search input:focus {
+    border-color: #E94BB5;
+}
+
+/* FILTROS */
+.stands-filters {
+    margin-bottom: 35px;
+}
+.stands-filters h2 {
+    color: #F6C945;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+.stands-filters-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.stands-filters-buttons button {
+    background-color: #403752;
+    color: #FFFFFF;
+    border: 2px solid transparent;
+    border-radius: 25px;
+    padding: 10px 18px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+.stands-filters-buttons button:hover {
+    border-color: #6945BB;
+}
+.stands-filters-buttons button.active {
+    background-color: #6945BB;
+    border-color: #F6C945;
+}
+/* RESULTADOS */
+.stands-results {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+stands-results span {
+    color: #C6A5E8;
+    font-size: 13px;
+}
+
+/* GRADE */
+
+/* .stands-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* CARDS */
+
+/* .stand-card {
+    background-color: #393148;
+    border: 1px solid #55476D;
+    border-radius: 16px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.stand-card:hover {
+    transform: translateY(-5px);
+    border-color: #E94B85;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+}
+
+/* IMAGENS */
+
+/* .stand-image {
+    width: 100%;
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+}
+
+.stand-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    display: block;
+} */
+
+/* IDENTIFICAÇÃO DA PARTE */
+
+.stand-part {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    background-color: #6945B8;
+    color: #FFFFFF;
+    padding: 7px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+/* INFORMAÇÕES */
+
+/* .stand-info {
+    padding: 16px;
+}
+
+ .stand-info h3 {
+    color: #FFFFFF;
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.stand-info p {
+    color: #C6A5E8;
+    font-size: 14px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.stand-info strong {
+    color: #F6C945;
+} */
+
+/* SEM RESULTADOS */
+
+.stands-empty {
+    text-align: center;
+    padding: 50px 15px;
+}
+
+.stands-empty h3 {
+    color: #F6C945;
+    margin-bottom: 12px;
+}
+
+.stands-empty p {
+    color: #D8D1E5;
+}
+
+/* RODAPÉ */
+
+.stands-page .characters-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 25px 10px;
+    color: #FFFFFF;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+    .stands-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* CELULAR */
+
+@media (max-width: 600px) {
+
+    .stands-page {
+        padding: 10px 0;
+    }
+
+    .stands-page .page-heading h1 {
+        font-size: 32px;
+    }
+
+    .stands-page .description {
+        font-size: 14px;
+    }
+
+    .stands-filters h2 {
+        font-size: 17px;
+    }
+
+    .stands-filter-buttons {
+        gap: 8px;
+    }
+
+    .stands-filter-buttons button {
+        padding: 9px 12px;
+        font-size: 11px;
+    }
+
+    .stands-results h2 {
+        font-size: 16px;
+    }
+
+    .stands-results span {
+        font-size: 11px;
+    }
+
+    .stands-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .stand-info {
+        padding: 11px;
+    }
+
+    .stand-info h3 {
+        font-size: 15px;
+    }
+
+    .stand-info p {
+        font-size: 12px;
+    }
+}

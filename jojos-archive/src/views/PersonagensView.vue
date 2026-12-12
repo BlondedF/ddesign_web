@@ -1,4 +1,4 @@
-import { usePersonagensStore } = 
+
 
 <template>
   <section class="characters-page">
