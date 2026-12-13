@@ -10,15 +10,6 @@
             </p>
         </div>
 
-        <!-- pesquisa -->
-        <div class="search-box">
-            <input 
-                type="text" 
-                v-model="pesquisa" 
-                placeholder="Pesquisar Stand ou usuário..."
-            />
-        </div>
-
         <!--- filtros -->
         <div class="filters">
             <h2>FILTRAR POR PARTE</h2>
@@ -121,9 +112,7 @@ export default {
 
     data() {
         return {
-            pesquisa: '',
             filtro: 'TODAS',
-
             partes: [
                 'TODAS',
                 'PARTE 3',
@@ -137,22 +126,10 @@ export default {
 
     computed: {
         standsFiltrados() {
-            return this.standsStore.stands.filter(
-                stand => {
-                    const correspondePesquisa =
-                        stand.nome
-                            .toLowerCase()
-                            .includes(this.pesquisa.toLowerCase()) ||
-                        stand.usuario
-                            .toLowerCase()
-                            .includes(this.pesquisa.toLowerCase())
-                    const correspondeParte = 
-                        this.filtro === 'TODAS' ||
-                        stand.parte === this.filtro
-
-                    return correspondePesquisa && correspondeParte
-                }
-            )
+            return this.standsStore.stands.filter(stand => {
+                return this.filtro === 'TODAS' ||
+                    stand.parte === this.filtro
+                })
         }
     }
 }
